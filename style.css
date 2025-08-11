@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+
+}
+
+.container{
+    width: 50%;
+    margin: 0 auto;
+
+
+}
+
+.container h1{
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    background-color: aqua;
+    padding: 10px 5px;
+    border-radius: 4px;
+}
+
+.list i{
+    cursor: pointer;
+}
+
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#added{
+    width: 150px;
+    height: 50px;
+    background-color: aqua;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
+
+.btn_for_status{
+    padding: 10px 5px;
+    margin: 250px 10px;
+    width: 150px;
+    height: 50px;
+    background-color: aqua;
+    border-radius: 4px;
+    cursor: pointer;
+}
